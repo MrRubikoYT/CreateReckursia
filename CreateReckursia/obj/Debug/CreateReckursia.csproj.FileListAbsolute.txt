@@ -1,0 +1,10 @@
+C:\Users\Kondr\source\repos\CreateReckursia\CreateReckursia\bin\Debug\CreateReckursia.exe.config
+C:\Users\Kondr\source\repos\CreateReckursia\CreateReckursia\bin\Debug\CreateReckursia.exe
+C:\Users\Kondr\source\repos\CreateReckursia\CreateReckursia\bin\Debug\CreateReckursia.pdb
+C:\Users\Kondr\source\repos\CreateReckursia\CreateReckursia\obj\Debug\CreateReckursia.csproj.AssemblyReference.cache
+C:\Users\Kondr\source\repos\CreateReckursia\CreateReckursia\obj\Debug\CreateReckursia.Form1.resources
+C:\Users\Kondr\source\repos\CreateReckursia\CreateReckursia\obj\Debug\CreateReckursia.Properties.Resources.resources
+C:\Users\Kondr\source\repos\CreateReckursia\CreateReckursia\obj\Debug\CreateReckursia.csproj.GenerateResource.cache
+C:\Users\Kondr\source\repos\CreateReckursia\CreateReckursia\obj\Debug\CreateReckursia.csproj.CoreCompileInputs.cache
+C:\Users\Kondr\source\repos\CreateReckursia\CreateReckursia\obj\Debug\CreateReckursia.exe
+C:\Users\Kondr\source\repos\CreateReckursia\CreateReckursia\obj\Debug\CreateReckursia.pdb
